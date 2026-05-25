@@ -105,6 +105,9 @@ new_customer = {
     "age": 30,
     "loan_amount": 350000
 }
+
+---
+
 # Learning Outcomes
 
 This project helped me learn:
@@ -117,6 +120,9 @@ This project helped me learn:
 - Model evaluation
 - Prediction using trained models
 - Comparing ML algorithms
+
+---
+
 # Author
 
 Mariya Ann

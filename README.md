@@ -105,8 +105,7 @@ new_customer = {
     "age": 30,
     "loan_amount": 350000
 }
-
----
+```
 
 # Learning Outcomes
 
@@ -115,14 +114,7 @@ This project helped me learn:
 - Machine Learning workflow
 - Data analysis using Pandas
 - Statistical analysis using NumPy
-- Training multiple ML algorithms
-- Classification vs Regression
-- Model evaluation
-- Prediction using trained models
-- Comparing ML algorithms
-
----
 
 # Author
 
-Mariya Ann
+**Mariya Ann**
